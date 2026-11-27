@@ -1,0 +1,14 @@
+cohort,step,stage,n,excluded
+diabetes,1,DEMO interview roster,11933,0.0
+diabetes,2,Age 20+,7809,4124.0
+diabetes,3,Exclude known pregnancy,7768,41.0
+diabetes,4,Positive fasting weight,2940,4828.0
+diabetes,5,Valid diabetes response,2940,0.0
+diabetes,6,Both biomarkers available,2938,2.0
+audit,1,Positive fasting weight with food-fast duration missing,0,
+audit,2,Positive fasting weight with food-fast duration outside 8–<24 h,0,
+audit,3,Pregnancy-ascertainment sensitivity domain,2928,
+audit,4,Strict yes/no diabetes response sensitivity domain,2827,
+audit,5,Complete four-marker domain with three BP pairs,5231,
+audit,6,Participants with at least one complete BP pair,5824,
+audit,7,Participants with at least two complete BP pairs,5818,

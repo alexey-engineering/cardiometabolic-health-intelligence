@@ -1,0 +1,379 @@
+{
+  "status": "passed",
+  "survey_participant_count": 11933,
+  "records_removed_in_warehouse_join": 0,
+  "dbt_tests_passed": 34,
+  "dbt_models_built": 12,
+  "dbt_version": "1.11.17",
+  "dbt_assertions": [
+    {
+      "test": "source_not_null_cdc_xport_bpxo_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_bmx_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_diq_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_demo_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_fastqx_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_ghb_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_glu_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_hdl_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_bmx_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_not_null_cdc_xport_tchol_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_bpxo_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_diq_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_fastqx_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_ghb_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_hdl_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_glu_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_bmx_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_relationships_cdc_xport_tchol_l_seqn__seqn__source_cdc_xport_demo_l_",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_bpxo_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_demo_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_fastqx_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_diq_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_glu_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_ghb_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_hdl_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "source_unique_cdc_xport_tchol_l_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "measurement_contract",
+      "status": "pass"
+    },
+    {
+      "test": "design_weights",
+      "status": "pass"
+    },
+    {
+      "test": "not_null_mart_cardiometabolic_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "unique_mart_cardiometabolic_seqn",
+      "status": "pass"
+    },
+    {
+      "test": "participant_reconciliation",
+      "status": "pass"
+    },
+    {
+      "test": "not_null_mart_data_quality_variable",
+      "status": "pass"
+    },
+    {
+      "test": "quality_reconciliation",
+      "status": "pass"
+    },
+    {
+      "test": "unique_mart_data_quality_variable",
+      "status": "pass"
+    }
+  ],
+  "counts": {
+    "adult_count": 7809,
+    "examined_count": 8860,
+    "positive_fasting_weight_count": 3361,
+    "adult_positive_fasting_weight_count": 2958
+  },
+  "sources": [
+    {
+      "dataset": "DEMO_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Demographic Variables and Sample Weights",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm",
+      "downloaded_at": "2026-11-26T07:54:53.729445+00:00",
+      "size_bytes": 2582160,
+      "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+      "format": "SAS XPORT v5",
+      "rows": 11933,
+      "columns": 27,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "All interviewed participants",
+      "weights": [
+        "WTINT2YR",
+        "WTMEC2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "BMX_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Body Measures",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.htm",
+      "downloaded_at": "2026-11-26T07:54:53.966013+00:00",
+      "size_bytes": 1563200,
+      "sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+      "format": "SAS XPORT v5",
+      "rows": 8860,
+      "columns": 22,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Examined participants; BMI and waist circumference from age 2",
+      "weights": [
+        "WTMEC2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "BPXO_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Blood Pressure - Oscillometric Measurements",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm",
+      "downloaded_at": "2026-11-26T07:54:54.150309+00:00",
+      "size_bytes": 696720,
+      "sha256": "189aa9bed689d2c69cf8d780b01de85073276fea5694dd52cdf696229f9054a6",
+      "format": "SAS XPORT v5",
+      "rows": 7801,
+      "columns": 12,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Examined participants aged 8 or older; protocol exclusions for specified arm conditions",
+      "weights": [
+        "WTMEC2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "GHB_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Glycohemoglobin",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GHB_L.htm",
+      "downloaded_at": "2026-11-26T07:54:54.321371+00:00",
+      "size_bytes": 174000,
+      "sha256": "67aee0353160e2392dc0a33bece99b90764a630c76d82415ac4639105ad9dd03",
+      "format": "SAS XPORT v5",
+      "rows": 7199,
+      "columns": 3,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Examined participants aged 12 or older",
+      "weights": [
+        "WTPH2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "GLU_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Plasma Fasting Glucose",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/GLU_L.htm",
+      "downloaded_at": "2026-11-26T07:54:54.482523+00:00",
+      "size_bytes": 129200,
+      "sha256": "70f773ab37e3d8485341f32137e280e05b9279e5fe9b6f0362e4052d8fe9a201",
+      "format": "SAS XPORT v5",
+      "rows": 3996,
+      "columns": 4,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Morning-session fasting subsample aged 12 or older; positive weight requires a specimen and 8 to less than 24 hours of fasting",
+      "weights": [
+        "WTSAF2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "TCHOL_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Cholesterol - Total",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TCHOL_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TCHOL_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TCHOL_L.htm",
+      "downloaded_at": "2026-11-26T07:54:54.662299+00:00",
+      "size_bytes": 259520,
+      "sha256": "5c3312e555bb0706fd97cbd63fcbc9e78f00bda8d2d149732d9dd368169b25d3",
+      "format": "SAS XPORT v5",
+      "rows": 8068,
+      "columns": 4,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Examined participants aged 6 or older",
+      "weights": [
+        "WTPH2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "HDL_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Cholesterol – High-Density Lipoprotein",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HDL_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HDL_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/HDL_L.htm",
+      "downloaded_at": "2026-11-26T07:54:54.832426+00:00",
+      "size_bytes": 259520,
+      "sha256": "c1bb43df5ca366f470b411c043f4aee7ae6552a7f4bca1178bc87b24fb9a7300",
+      "format": "SAS XPORT v5",
+      "rows": 8068,
+      "columns": 4,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Examined participants aged 6 or older",
+      "weights": [
+        "WTPH2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "DIQ_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Diabetes",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.htm",
+      "downloaded_at": "2026-11-26T07:54:55.030331+00:00",
+      "size_bytes": 847600,
+      "sha256": "9535a023673ae869afae19d842d8679e06f6a464606ac15900686b41ef05090f",
+      "format": "SAS XPORT v5",
+      "rows": 11744,
+      "columns": 9,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Interviewed participants aged 1 or older; question-specific skip patterns",
+      "weights": [
+        "WTINT2YR"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    },
+    {
+      "dataset": "FASTQX_L",
+      "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+      "title": "Fasting Questionnaire",
+      "cycle": "August 2021–August 2023",
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FASTQX_L.xpt",
+      "retrieved_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FASTQX_L.xpt",
+      "dictionary_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/FASTQX_L.htm",
+      "downloaded_at": "2026-11-26T07:54:55.251815+00:00",
+      "size_bytes": 1330000,
+      "sha256": "e687d7ed729e81b256dbf911c9737883d948c1441079b012741d8ea3b115be6b",
+      "format": "SAS XPORT v5",
+      "rows": 8727,
+      "columns": 19,
+      "grain": "one row per survey participant in this component",
+      "linkage_key": "SEQN",
+      "eligible_population": "Examined participants aged 1 or older",
+      "weights": [
+        "WTMEC2YR",
+        "WTSAF2YR when joining the eligible fasting subsample"
+      ],
+      "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+      "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+      "validation": "verified_xport_and_schema"
+    }
+  ],
+  "notes": [
+    "Eligibility by screening age and examination status is a coverage proxy. Actual component eligibility can use age at examination and protocol-specific criteria.",
+    "GLU_L absence among age/exam eligible rows combines nonselection into the fasting subsample with component absence. The fasting-weight counts use WTSAF2YR > 0.",
+    "Education codes 7 and 9, diabetes-response codes 7 and 9, and unknown pregnancy status count as missing for item coverage. The staged records preserve those codes.",
+    "Positive but extreme biomedical measurements remain in the data. Unit validation uses official conversion factors and the published precision of the SI fields.",
+    "Pandas XPT zero decoding was normalized for the exact 2^-260 artifact before staging. CDC codebook zero counts confirm the correction."
+  ]
+}

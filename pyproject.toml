@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools==84.1.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardiometabolic-health-intelligence"
+version = "0.1.0"
+description = "Design-based cardiometabolic analysis of August 2021–August 2023 NHANES"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "certifi", "pandas==2.3.3", "numpy", "duckdb==1.5.6",
+  "dbt-core==1.11.17", "dbt-duckdb==1.11.1", "plotly",
+  "matplotlib", "openpyxl==3.1.5", "python-pptx==1.0.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: uses official data already downloaded locally"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 105
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

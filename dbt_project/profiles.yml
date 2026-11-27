@@ -1,0 +1,12 @@
+cardiometabolic_health:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('CMH_DUCKDB_PATH') }}"
+      threads: 2
+      settings:
+        threads: 2
+        memory_limit: '512MB'
+        autoinstall_known_extensions: false
+        autoload_known_extensions: false

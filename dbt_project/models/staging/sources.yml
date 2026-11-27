@@ -1,0 +1,92 @@
+version: 2
+sources:
+  - name: cdc_xport
+    schema: bronze
+    description: Verified numeric projections of the nine CDC NHANES 2021–2023 public-use XPT components.
+    tables:
+      - name: demo_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+      - name: bmx_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: bpxo_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: ghb_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: glu_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: tchol_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: hdl_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: diq_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn
+      - name: fastqx_l
+        columns:
+          - name: seqn
+            data_tests:
+              - not_null
+              - unique
+              - relationships:
+                  arguments:
+                    to: source('cdc_xport', 'demo_l')
+                    field: seqn

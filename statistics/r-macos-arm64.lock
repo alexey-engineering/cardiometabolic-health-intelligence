@@ -1,0 +1,47 @@
+{
+  "r_version": "4.5.0",
+  "platform": "Darwin arm64",
+  "repository": "https://cran.r-project.org/bin/macosx/big-sur-arm64/contrib/4.5/",
+  "bundled_packages": {
+    "Matrix": "1.7.3",
+    "survival": "3.8.3",
+    "lattice": "0.22.6"
+  },
+  "packages": [
+    {
+      "name": "DBI",
+      "archive": "DBI_1.3.0.tgz",
+      "sha256": "de94f8e6fdd8fc109ea5f9d38f0520d4571fe55a4ed7d2cff34aa111e13f3793"
+    },
+    {
+      "name": "minqa",
+      "archive": "minqa_1.2.8.tgz",
+      "sha256": "4f92763c3b0609369728d30b028f5aae072e3f53a8d52abe3dc009403d13c8e8"
+    },
+    {
+      "name": "numDeriv",
+      "archive": "numDeriv_2016.8-1.1.tgz",
+      "sha256": "e7a95371ca023c12250f10d39872896f9855ade1401530f729d81e4aaadcf337"
+    },
+    {
+      "name": "mitools",
+      "archive": "mitools_2.7.tgz",
+      "sha256": "2e0e211852a6736983188a45539917a2d17d74754cab0ef9f58846f723b0b1c0"
+    },
+    {
+      "name": "Rcpp",
+      "archive": "Rcpp_1.1.2.tgz",
+      "sha256": "d762da8219d2b23d783753b322fb34000cb20b88b396d052865beb96a99d8201"
+    },
+    {
+      "name": "RcppArmadillo",
+      "archive": "RcppArmadillo_15.8.0-1.tgz",
+      "sha256": "665cdc70ed76f1abc046276d7752c93587dfc53833dd7b406ea879221b0a146e"
+    },
+    {
+      "name": "survey",
+      "archive": "survey_4.5.tgz",
+      "sha256": "92ace275320d5670f685f4e6651fac2791eb44e302ca496a55328eee6e543bd8"
+    }
+  ]
+}

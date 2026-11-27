@@ -1,0 +1,112 @@
+{
+  "run_id": "20261126T080709Z-a2d82aa0",
+  "command": "run",
+  "platform": "Darwin arm64",
+  "python": "3.11.15",
+  "packages": {
+    "pandas": "2.3.3",
+    "numpy": "2.4.6",
+    "duckdb": "1.5.6",
+    "dbt-core": "1.11.17",
+    "dbt-duckdb": "1.11.1",
+    "plotly": "6.9.0",
+    "openpyxl": "3.1.5",
+    "python-pptx": "1.0.2"
+  },
+  "steps": [
+    {
+      "stage": "ingest",
+      "status": "EXECUTED",
+      "seconds": 0.055
+    },
+    {
+      "stage": "validate",
+      "status": "EXECUTED",
+      "seconds": 0.049
+    },
+    {
+      "stage": "transform",
+      "status": "EXECUTED",
+      "seconds": 3.348
+    },
+    {
+      "stage": "analyze",
+      "status": "EXECUTED",
+      "seconds": 2.951
+    },
+    {
+      "stage": "export",
+      "status": "EXECUTED",
+      "seconds": 0.055
+    },
+    {
+      "stage": "report",
+      "status": "EXECUTED",
+      "seconds": 0.705
+    }
+  ],
+  "code_sha256": {
+    "config/indicators.csv": "5aecf7725147fd4b674b9e7297feea32b9fbd1cf204cc58d3b009c2a2adaf0a2",
+    "config/nchs_db516.csv": "bebb28623131961b9e6e82e02e994ceb406c8a0025d26ca2d1fc06bc0affb09c",
+    "config/sources.json": "f3ff82d876e25793eed907fc64428472a3e45876eb41e3dfa880be89e48a40f6",
+    "dbt_project/dbt_project.yml": "30a3475ddf239c56eaf6c9ce82c1401d3cf855e1ea8b2ac40fdc32e603130188",
+    "dbt_project/models/intermediate/int_blood_pressure.sql": "16ad1e0876b50a976d92c74457d340cea489b0a09a8f7b51bf14506ef8a90ec9",
+    "dbt_project/models/marts/mart_cardiometabolic.sql": "f3c7fe30f62cd664c1da14362b397adc56964b6a7acc135d4c02a2b3b004a3a4",
+    "dbt_project/models/marts/mart_data_quality.sql": "3e27239b69755f84a4abfbfcbc15f494eebfef886e8c6f7e8c7c793df960fb67",
+    "dbt_project/models/marts/marts.yml": "e8939fc263d126fb83433cf9fec0ddc81a21e1c167ba595b840b161a8c84b325",
+    "dbt_project/models/staging/sources.yml": "7bccc31f4600bcc92d3c356b8ea2786f69f792109ce5cb734f7562dff7fcbfff",
+    "dbt_project/models/staging/stg_bmx.sql": "55f4fbe83dd85331dd0b6052803029e66b80837528be1162e933e3573ebd526f",
+    "dbt_project/models/staging/stg_bpxo.sql": "c1b82d0818815cb449a5acc66f7c1de0a3fe3f60db09641864e5a50930d6de71",
+    "dbt_project/models/staging/stg_demo.sql": "310b4410b97e1461054d8f61f987599c4a6997f11c7841b90749d6ebdd8d59b8",
+    "dbt_project/models/staging/stg_diq.sql": "038df0c16840453a52fd59d1252bc3ddbd9b2891f8035c439090aba1f48ee0eb",
+    "dbt_project/models/staging/stg_fastqx.sql": "274e4ad87fc0e1a6f2194cb3d85ff2b08ea7ed8537ab23f45ace19ae5481ae84",
+    "dbt_project/models/staging/stg_ghb.sql": "0e11cafe853449e56582eab61387ae4825e19638d3594b31f0d4fefdd717725e",
+    "dbt_project/models/staging/stg_glu.sql": "d8c39317ceefda928335f342fd4fbb5ed6fc43a2176efd41d7f3de6168bec329",
+    "dbt_project/models/staging/stg_hdl.sql": "cc8e9a15d0c1c098ae9464c6d20ef7301eeacd19fd1993daeb02c43387d4f32c",
+    "dbt_project/models/staging/stg_tchol.sql": "0900731c6cc0db3c05ee75ab9c4c056f5a138bf3b2a2d88199cd659c0225eab1",
+    "dbt_project/profiles.yml": "277b18b2d8ed3d4eccfdbd96659c3f77d978ee5b1a82a93b3edf9d59455b7c46",
+    "dbt_project/tests/design_weights.sql": "80bad7d91a17db1e4bcfa5d93e0a2c544a5c4501ff49c4f09d752491647bac7e",
+    "dbt_project/tests/measurement_contract.sql": "dd941ac73580601a63c9fcee6a4814e0c47ed6f3f523202badbd1b8cc8a79231",
+    "dbt_project/tests/participant_reconciliation.sql": "a7652e01fdc916f2e0aa6f5fe2463e99ab9ded9ead2f3659258ef154fc9dda0d",
+    "dbt_project/tests/quality_reconciliation.sql": "a65b02936fdc57cf9026c42c52f2d6de75ff49d74fcdd98ceb66a5ce97a918ed",
+    "requirements.lock": "e8d1f4bc91cd2fe36531e43f576df4b377dd63f572552462d53f713da090087e",
+    "src/cardiometabolic_health/__init__.py": "c3c0fce9950574ea658451c7e4f49bfc61e8062b6d9ff1072b622f25d409f0d3",
+    "src/cardiometabolic_health/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/cardiometabolic_health/cli.py": "6e1ec3e9658cf00005d6a0710a5ab5d5d4d3ba277f9f8b4135f73cc372eba803",
+    "src/cardiometabolic_health/export.py": "d6b9d45a48cbe98564b78985f53c974ff68852adc8638691c4b633a4651d6bdd",
+    "src/cardiometabolic_health/ingestion.py": "a150cc56214717d9e22440c61ded50255f6ad60f8bfa30f05c332de880594630",
+    "src/cardiometabolic_health/report.py": "6a7b93b3bbcb993a8b59cf08e245221502777979bd55ad6b38e63624f1be2eac",
+    "src/cardiometabolic_health/transform.py": "0e6c681ff63d55b4a065de759d595b1f8e40f81baaebc0906dab713f4abf0006",
+    "statistics/analyze.R": "9d290b90f6018e6b6a6d9e49f90680021fb1a26f41e418e50a0637f53975acbe",
+    "statistics/prevalence.R": "38c9989123cc3857d00bbcc8ec8ca8f10411d8b6153ef6c1e05833921acdba8c",
+    "statistics/r-macos-arm64.lock": "3e9f38d7f2a24d279f10a374377915c3acfd8ef4a8c1603cda97607ce4f3bb6f",
+    "statistics/regression.R": "aad1d41847edc413278be2bc96fbc5b7bb04080a688a8a7904f80c0283aa2ddf",
+    "statistics/survey_design.R": "2edc7b4ec3266929ddff0f155ee77ceb41a4aec1aed6d1418ed703907b27a412"
+  },
+  "status": "EXECUTED",
+  "output_sha256": {
+    "dashboard.html": "20b8bd1d35a86d50b7d4c471eca406bc9d3a324ce46a73d0033926102a8fa36c",
+    "diabetes_prevalence.png": "5760177419d6fe3819b16d4ab8148ec0000f1577fc6f18831cd0e132a27c6233",
+    "scientific_report.md": "fa2548942a3511a86d94c075cb46c0f385501c5321964d48ba4d10a2bc5a2b15",
+    "executive_report.md": "e5f477dab93f74300e9a6aac2a772a0927e695087cd7caecc174653d89bff925",
+    "executive_presentation.pptx": "bdd65d1077684937563c99c6a25517490a1356acfec1bf6a762ccf7c80774ce7",
+    "cardiometabolic_analytics.xlsx": "a50c011eff0fd0d5275c152818891656b85bb306568f6bac4f520193f2e43c69",
+    "quality_report.md": "457755f2921b63369b6ccc22e2924c8baf3bfaa27a68ef18b225ef056139beb3",
+    "validation_report.md": "73e27ecbd90e50f64396a3b7262b7abb8b18aa79af80295cd2d638fa5274edbc",
+    "data_quality.json": "98d3d3ceb799b032956dad2e1b7212c96326a19a18b8f43314c9474d8f1af9cb",
+    "sources.json": "74477d957a516e6b3f2c247a8be4f5459c7b616c43bc78255727d27c9e9bd86e",
+    "r_runtime.txt": "e5bd23ebe28111936d525dcd9f6694a13b2f9956222654c3029e6851da3d3e48",
+    "bi/cohort_flow.csv": "3df3a3761927b431e13dba8ca4120c90f95cb398792a01640254b33914f47c22",
+    "bi/cohort_flow.parquet": "70d109e61a1351a55ebba1a0814babf668bda878ea024749cbfc97d14f9a31a7",
+    "bi/data_quality.csv": "f6ebc9a42a26e8e1ff7b08603fe3dd166493c4ab3f7db6a6615e03e75e49ab18",
+    "bi/data_quality.parquet": "e7d6d6d15afe482d5d79ebf0081905a098785b66ad57fa3ece1872b0452a3113",
+    "bi/survey_estimates.csv": "70ade0b6a1766e94fd0faedda57982231683d7c47cdf9a9a90855222d27f61cf",
+    "bi/survey_estimates.parquet": "2946e662cab93378fab4e97d000e4e71d3380edc97e8d30a3fbb6e5c387c19ac",
+    "bi/regression.csv": "b56ce7de3614abe608b48580332ff688481849c14ee4cfd7c00e9bbb89031d98",
+    "bi/regression.parquet": "89e0d66de94ea63b8a4933fe8229eb00327eadc5ed87332a41daeea41b3b91fe",
+    "bi/external_validation.csv": "2c71ef11894627dfc2552e22364eb1cdcaee81a3927e4086300e4c8ef5d4d23c",
+    "bi/external_validation.parquet": "d4c229098bc9266c8a9f01bb75babcbbe88f2d59ddc3b0c63d897ee4d04ba253",
+    "bi/indicators.csv": "5aecf7725147fd4b674b9e7297feea32b9fbd1cf204cc58d3b009c2a2adaf0a2",
+    "dashboard_screenshot.png": "58c852dc24d0d85324c3c1d2b77e9718d4de7a36dba4a9ba0738431da93f3f9e"
+  }
+}

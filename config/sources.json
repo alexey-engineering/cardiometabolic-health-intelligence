@@ -1,0 +1,72 @@
+{
+  "institution": "Centers for Disease Control and Prevention, National Center for Health Statistics",
+  "cycle": "August 2021–August 2023",
+  "catalog_url": "https://wwwn.cdc.gov/nchs/nhanes/search/datapage.aspx?Cycle=2021-2023",
+  "data_use_url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+  "use_restrictions": "Statistical analysis and reporting under the NCHS Data User Agreement. No participant identification or re-identification.",
+  "datasets": {
+    "DEMO_L": {
+      "title": "Demographic Variables and Sample Weights",
+      "expected_rows": 11933,
+      "eligible": "All interviewed participants",
+      "weights": ["WTINT2YR", "WTMEC2YR"],
+      "columns": ["SEQN", "RIDAGEYR", "RIAGENDR", "RIDRETH3", "DMDEDUC2", "INDFMPIR", "RIDEXPRG", "RIDSTATR", "SDMVSTRA", "SDMVPSU", "WTINT2YR", "WTMEC2YR"]
+    },
+    "BMX_L": {
+      "title": "Body Measures",
+      "expected_rows": 8860,
+      "eligible": "Examined participants; BMI and waist circumference from age 2",
+      "weights": ["WTMEC2YR"],
+      "columns": ["SEQN", "BMDSTATS", "BMXBMI", "BMXWAIST"]
+    },
+    "BPXO_L": {
+      "title": "Blood Pressure - Oscillometric Measurements",
+      "expected_rows": 7801,
+      "eligible": "Examined participants aged 8 or older; protocol exclusions for specified arm conditions",
+      "weights": ["WTMEC2YR"],
+      "columns": ["SEQN", "BPXOSY1", "BPXODI1", "BPXOSY2", "BPXODI2", "BPXOSY3", "BPXODI3"]
+    },
+    "GHB_L": {
+      "title": "Glycohemoglobin",
+      "expected_rows": 7199,
+      "eligible": "Examined participants aged 12 or older",
+      "weights": ["WTPH2YR"],
+      "columns": ["SEQN", "WTPH2YR", "LBXGH"]
+    },
+    "GLU_L": {
+      "title": "Plasma Fasting Glucose",
+      "expected_rows": 3996,
+      "eligible": "Morning-session fasting subsample aged 12 or older; positive weight requires a specimen and 8 to less than 24 hours of fasting",
+      "weights": ["WTSAF2YR"],
+      "columns": ["SEQN", "WTSAF2YR", "LBXGLU", "LBDGLUSI"]
+    },
+    "TCHOL_L": {
+      "title": "Cholesterol - Total",
+      "expected_rows": 8068,
+      "eligible": "Examined participants aged 6 or older",
+      "weights": ["WTPH2YR"],
+      "columns": ["SEQN", "WTPH2YR", "LBXTC", "LBDTCSI"]
+    },
+    "HDL_L": {
+      "title": "Cholesterol – High-Density Lipoprotein",
+      "expected_rows": 8068,
+      "eligible": "Examined participants aged 6 or older",
+      "weights": ["WTPH2YR"],
+      "columns": ["SEQN", "WTPH2YR", "LBDHDD", "LBDHDDSI"]
+    },
+    "DIQ_L": {
+      "title": "Diabetes",
+      "expected_rows": 11744,
+      "eligible": "Interviewed participants aged 1 or older; question-specific skip patterns",
+      "weights": ["WTINT2YR"],
+      "columns": ["SEQN", "DIQ010", "DIQ050", "DIQ070"]
+    },
+    "FASTQX_L": {
+      "title": "Fasting Questionnaire",
+      "expected_rows": 8727,
+      "eligible": "Examined participants aged 1 or older",
+      "weights": ["WTMEC2YR", "WTSAF2YR when joining the eligible fasting subsample"],
+      "columns": ["SEQN", "PHAFSTHR", "PHAFSTMN", "PHDSESNZ"]
+    }
+  }
+}

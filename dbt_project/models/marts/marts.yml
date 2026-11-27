@@ -1,0 +1,19 @@
+version: 2
+models:
+  - name: mart_cardiometabolic
+    description: >
+      One row per DEMO_L participant. Component joins preserve the interviewed universe.
+      Blood pressure averages consecutive complete systolic/diastolic reading pairs.
+      Survey domains and inferential estimates are defined and constructed by the R analysis.
+    columns:
+      - name: seqn
+        description: CDC public-use participant key. Private pipeline only.
+        data_tests: [unique, not_null]
+  - name: mart_data_quality
+    description: >
+      Aggregate item coverage. Screening age and examination status approximate
+      component eligibility and may differ at age cutoffs. Fasting selection
+      and component-specific protocol exclusions remain separate.
+    columns:
+      - name: variable
+        data_tests: [unique, not_null]

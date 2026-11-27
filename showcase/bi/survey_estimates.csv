@@ -1,0 +1,273 @@
+indicator,grouping,group,unit,weight,n,n_eff,df,estimate,lower,upper,se,status,reason,method,cohort
+total_diabetes,overall,All adults,proportion,WTSAF2YR,2938,1192.0941760089,15.0,0.157869109491726,0.135897792703944,0.181857327089042,0.0105604663137581,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,sex,Male,proportion,WTSAF2YR,1306,1240.00239261474,15.0,0.179674239588853,0.156904903412379,0.204253732125193,0.010902468010831,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,sex,Female,proportion,WTSAF2YR,1632,700.320596406753,15.0,0.136575345528954,0.109960856641828,0.166869097414414,0.0129762716050459,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,age,20–39,proportion,WTSAF2YR,688,456.459386811354,15.0,0.0356744931108281,0.0195491608803397,0.0593221901861254,0.0086813978882638,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,age,40–59,proportion,WTSAF2YR,861,711.34158836428,15.0,0.177032335367282,0.147385140438057,0.209881406829501,0.0143112834969796,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,age,60+,proportion,WTSAF2YR,1389,473.953366178401,15.0,0.2725633654627,0.229577219048958,0.318938981395354,0.0204533061896549,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,bmi,BMI <25,proportion,WTSAF2YR,779,779.0,15.0,0.0678571798922568,0.0506627589432788,0.0886578815477446,0.0085962934825024,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,bmi,BMI 25–<30,proportion,WTSAF2YR,936,594.414008361674,15.0,0.123307103533259,0.0958884878797302,0.155234092552946,0.0134856931652744,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,bmi,BMI ≥30,proportion,WTSAF2YR,1190,840.624785475718,15.0,0.241930437587759,0.210900686087729,0.275114517948382,0.0147706187917331,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,education,High school or less,proportion,WTSAF2YR,932,446.386854317397,15.0,0.196391976528456,0.157555534978881,0.240053303556977,0.018803050148735,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,education,Some college or associate degree,proportion,WTSAF2YR,884,617.548828774315,15.0,0.172027903036624,0.140674335970732,0.207136453520103,0.0151869879058429,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,education,College degree or higher,proportion,WTSAF2YR,1122,465.670475972943,15.0,0.106773481570244,0.0780858106732611,0.141517047927247,0.0143111045351895,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,income,PIR <1.30,proportion,WTSAF2YR,485,300.80018794451,15.0,0.175759490717222,0.131149811113993,0.228065319565584,0.0219455929050235,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,income,PIR 1.30–<3.50,proportion,WTSAF2YR,969,553.054875505294,15.0,0.187360991757636,0.153039486334433,0.225682229746698,0.0165922127759076,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,income,PIR ≥3.50,proportion,WTSAF2YR,1121,502.151528538046,15.0,0.12157067680611,0.0920701137871793,0.156453232879509,0.0145831195168202,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,race,Mexican American,proportion,WTSAF2YR,218,218.0,11.0,0.192627549684724,0.140310249124302,0.254334630423007,0.0250206547596256,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,race,Other Hispanic,proportion,WTSAF2YR,286,246.381093596335,12.0,0.148929676553439,0.102754726435196,0.205788708971458,0.0226813895395604,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,race,Non-Hispanic White,proportion,WTSAF2YR,1791,548.979903479361,15.0,0.139162887720341,0.109002685503307,0.174001631882403,0.0147721593478917,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,race,Non-Hispanic Black,proportion,WTSAF2YR,296,86.1481873855017,14.0,0.245532766714295,0.15201994282328,0.360695432812808,0.046371575150066,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,race,Non-Hispanic Asian,proportion,WTSAF2YR,166,166.0,11.0,0.133209112803458,0.0855113183398134,0.194526783319509,0.0212633366222051,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,race,Other race including multiracial,proportion,WTSAF2YR,181,181.0,14.0,0.181809196556595,0.128507478801564,0.245842863347178,0.0257755551412122,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes,age_adjusted,All adults,proportion,WTSAF2YR,2938,1113.92213502654,15.0,0.143100275327403,0.121358394995402,0.16709833771289,0.0101308465362789,publishable,,Direct age standardization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,overall,All adults,proportion,WTSAF2YR,2938,1066.9034081154,15.0,0.112996568292084,0.0930816750246263,0.135475417810767,0.0096924311768155,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,sex,Male,proportion,WTSAF2YR,1306,1306.0,15.0,0.129019409108933,0.110215208452892,0.149735551278351,0.00907981301046,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,sex,Female,proportion,WTSAF2YR,1632,588.675899807083,15.0,0.097349489423611,0.0727785638380087,0.126815048542811,0.012217673835157,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,age,20–39,proportion,WTSAF2YR,688,550.009198509203,15.0,0.0223762506671623,0.0109830675512288,0.0402637138876051,0.0063065893707652,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,age,40–59,proportion,WTSAF2YR,861,861.0,15.0,0.121036960412739,0.0997224409653102,0.14505630969829,0.0103743660864555,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,age,60+,proportion,WTSAF2YR,1389,380.194956458975,15.0,0.204685999444838,0.161962060371133,0.252935981346704,0.0206923686521436,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,bmi,BMI <25,proportion,WTSAF2YR,779,388.096670458188,15.0,0.0519151850658523,0.0305785042413608,0.081727054164005,0.0112616192556572,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,bmi,BMI 25–<30,proportion,WTSAF2YR,936,581.825430573105,15.0,0.0953662718485103,0.0709240006848993,0.12478288830966,0.0121769196598449,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,bmi,BMI ≥30,proportion,WTSAF2YR,1190,934.739351948747,15.0,0.163026675448785,0.137962092297396,0.190628575214489,0.0120820292038,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,education,High school or less,proportion,WTSAF2YR,932,522.322807709187,15.0,0.146330775565726,0.114738065506309,0.182737024662143,0.0154647589361583,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,education,Some college or associate degree,proportion,WTSAF2YR,884,669.639201701006,15.0,0.119752033954235,0.094201753990688,0.149334906982838,0.0125465271109617,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,education,College degree or higher,proportion,WTSAF2YR,1122,412.351540402575,15.0,0.0732694253572654,0.0482441802740204,0.10580669170684,0.0128322947879333,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,income,PIR <1.30,proportion,WTSAF2YR,485,261.588734098226,15.0,0.14591552254243,0.102271276949647,0.199290225517322,0.0218268791416639,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,income,PIR 1.30–<3.50,proportion,WTSAF2YR,969,863.961666621303,15.0,0.125238328342555,0.102132141999455,0.151410591781617,0.0112607227847988,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,income,PIR ≥3.50,proportion,WTSAF2YR,1121,493.552566435245,15.0,0.0860265254516137,0.0609719527098186,0.117118224952045,0.0126216542680091,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,race,Mexican American,proportion,WTSAF2YR,218,134.018930348829,11.0,0.1344295225552,0.0762877349260705,0.213758759485939,0.029465612422686,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,race,Other Hispanic,proportion,WTSAF2YR,286,221.917418103992,12.0,0.115611919849649,0.072951831581965,0.171378901658704,0.0214648101355077,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,race,Non-Hispanic White,proportion,WTSAF2YR,1791,673.53874287107,15.0,0.100115799818018,0.0767294750072375,0.127737718486072,0.0115654712402464,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,race,Non-Hispanic Black,proportion,WTSAF2YR,296,152.55720654751,14.0,0.173021613515873,0.112007349563899,0.249708388680122,0.0306253382827564,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,race,Non-Hispanic Asian,proportion,WTSAF2YR,166,166.0,11.0,0.0796814896731315,0.0433771331306454,0.131849439877827,0.0186651468206036,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,race,Other race including multiracial,proportion,WTSAF2YR,181,181.0,14.0,0.137247128965226,0.0906942101659132,0.196118556281238,0.0226437508760432,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+diagnosed_diabetes,age_adjusted,All adults,proportion,WTSAF2YR,2938,1208.12939419673,15.0,0.101285506140149,0.0834716356356937,0.121431491720374,0.0083059377485159,publishable,,Direct age standardization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,overall,All adults,proportion,WTSAF2YR,2938,1299.3020137604,15.0,0.0448725411996422,0.0334151306707393,0.058838066988741,0.0057433587156902,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,sex,Male,proportion,WTSAF2YR,1306,837.258424090661,15.0,0.05065483047992,0.0357130332811753,0.0694625373258171,0.0075786655639769,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,sex,Female,proportion,WTSAF2YR,1632,1232.01804509626,15.0,0.039225856105343,0.0282842466663871,0.0528547069896224,0.005530804842841,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,age,20–39,proportion,WTSAF2YR,688,472.583999669508,15.0,0.0132982424436658,0.0045318739628055,0.0300043774725839,0.0052692713916953,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,age,40–59,proportion,WTSAF2YR,861,342.715571496826,15.0,0.0559953749545424,0.0325133063517009,0.0890026833406843,0.0124192743468223,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,age,60+,proportion,WTSAF2YR,1389,1206.02863497587,15.0,0.0678773660178615,0.053227108668391,0.0850737174416016,0.0072430287274884,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,bmi,BMI <25,proportion,WTSAF2YR,779,449.56555344089,15.0,0.0159419948264045,0.0059203768548571,0.0342127241522329,0.005907247505116,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,bmi,BMI 25–<30,proportion,WTSAF2YR,936,936.0,15.0,0.0279408316847483,0.0183564006715263,0.0406292631411146,0.0037101548779613,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,bmi,BMI ≥30,proportion,WTSAF2YR,1190,487.292854347171,15.0,0.0789037621389733,0.0547922704599506,0.109250842849669,0.0122125495337454,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,education,High school or less,proportion,WTSAF2YR,932,788.127963281226,15.0,0.0500612009627301,0.0348010466356769,0.0694377198277976,0.007767836516518,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,education,Some college or associate degree,proportion,WTSAF2YR,884,482.150789943694,15.0,0.0522758690823889,0.0327985517032248,0.0785271222881861,0.0101367832175491,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,education,College degree or higher,proportion,WTSAF2YR,1122,553.115123734577,15.0,0.0335040562129786,0.0191547560670083,0.0540728926844204,0.0076514006842272,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,income,PIR <1.30,proportion,WTSAF2YR,485,485.0,15.0,0.0298439681747921,0.0165982837960074,0.0491652561608248,0.0057727729008843,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,income,PIR 1.30–<3.50,proportion,WTSAF2YR,969,393.775684500686,15.0,0.0621226634150807,0.0387321365433876,0.0936310831820201,0.0121639214438494,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,income,PIR ≥3.50,proportion,WTSAF2YR,1121,643.063626289895,15.0,0.0355441513544964,0.0216502666693531,0.0547284310054473,0.0073012677946577,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,race,Mexican American,proportion,WTSAF2YR,218,218.0,11.0,0.0581980271295247,0.0291938606223327,0.102233042646495,0.0153862009917217,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,race,Other Hispanic,proportion,WTSAF2YR,286,,12.0,,,,,suppressed,confidence interval too wide,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,race,Non-Hispanic White,proportion,WTSAF2YR,1791,1199.73177853467,15.0,0.0390470879023234,0.0279970712989649,0.0528600841961502,0.0055924652907714,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,race,Non-Hispanic Black,proportion,WTSAF2YR,296,,14.0,,,,,suppressed,confidence interval too wide,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,race,Non-Hispanic Asian,proportion,WTSAF2YR,166,,11.0,,,,,suppressed,confidence interval too wide,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,race,Other race including multiracial,proportion,WTSAF2YR,181,,14.0,,,,,suppressed,confidence interval too wide,Taylor linearization; Korn–Graubard 95% CI,diabetes
+undiagnosed_diabetes,age_adjusted,All adults,proportion,WTSAF2YR,2938,1021.00600506595,15.0,0.0418147691872543,0.0294757617515704,0.057389604949232,0.0063311883829746,publishable,,Direct age standardization; Korn–Graubard 95% CI,diabetes
+undiagnosed_fraction,overall,All adults,proportion,WTSAF2YR,565,183.556036480638,15.0,0.284238894766136,0.21496334351809,0.361915810828612,0.033292121018974,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,sex,Male,proportion,WTSAF2YR,296,161.676610495079,15.0,0.281925948849613,0.20864677358507,0.36482971332323,0.0353857613360955,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,sex,Female,proportion,WTSAF2YR,269,126.424012186734,15.0,0.287210374269396,0.204177888209209,0.382290522656913,0.0402407403291475,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,age,20–39,proportion,WTSAF2YR,27,,3.0,,,,,suppressed,denominator <30 or domain degrees of freedom <8,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,age,40–59,proportion,WTSAF2YR,162,71.1895981463579,15.0,0.316300267057829,0.203243251450999,0.44785010892319,0.0551155586434158,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,age,60+,proportion,WTSAF2YR,376,204.947665211032,15.0,0.249033342770162,0.186767270847585,0.320034818639279,0.0302076950870861,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,bmi,BMI <25,proportion,WTSAF2YR,62,,10.0,,,,,suppressed,effective denominator <30,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,bmi,BMI 25–<30,proportion,WTSAF2YR,155,155.0,15.0,0.226595474908808,0.163297171380421,0.300644825133251,0.0285270698299133,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,bmi,BMI ≥30,proportion,WTSAF2YR,335,128.423640335487,15.0,0.326142352842029,0.239573284559328,0.422395827899612,0.0413680635943495,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,education,High school or less,proportion,WTSAF2YR,241,188.941791508688,15.0,0.254904512127442,0.189656265099318,0.329381866338435,0.0317052158182517,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,education,Some college or associate degree,proportion,WTSAF2YR,179,88.1279178915405,14.0,0.303880173853305,0.20265119629885,0.421246189453076,0.0489932703277225,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,education,College degree or higher,proportion,WTSAF2YR,145,51.4163273679915,15.0,0.313786304616629,0.182795188491837,0.470790412422551,0.0647136889299925,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,income,PIR <1.30,proportion,WTSAF2YR,115,76.3292138223268,12.0,0.169800037841529,0.0870070104234365,0.285332527585938,0.0429748976809398,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,income,PIR 1.30–<3.50,proportion,WTSAF2YR,217,97.0409249974416,14.0,0.33156668756024,0.231431371136413,0.444279647235594,0.0477899993110231,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+undiagnosed_fraction,income,PIR ≥3.50,proportion,WTSAF2YR,161,75.8736595797339,15.0,0.292374380798956,0.186190254797894,0.418182162189081,0.0522186831552927,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_cases
+diagnosed_interview,overall,All adults,proportion,WTINT2YR,7806,2282.7195419341,15.0,0.111576461079468,0.0978718472399739,0.126472896541045,0.0065897667289098,publishable,,Taylor linearization; Korn–Graubard 95% CI,interview
+total_diabetes_strict_no,overall,All adults,proportion,WTSAF2YR,2827,1197.89793561596,15.0,0.151864032809667,0.130314630040086,0.175456502184807,0.010369320461952,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_strict_no
+undiagnosed_dual_positive,overall,All adults,proportion,WTSAF2YR,2938,2938.0,15.0,0.0176551118970773,0.0129677047883708,0.0234589533654813,0.0023659320541241,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes
+total_diabetes_known_pregnancy,overall,All adults,proportion,WTSAF2YR,2928,1165.70803491032,15.0,0.158388138341382,0.136144222826416,0.182691969857532,0.010693561120273,publishable,,Taylor linearization; Korn–Graubard 95% CI,diabetes_known_pregnancy
+mean_hba1c,overall,All adults,%,WTPH2YR,5730,,15.0,5.71526026302512,5.64999889369181,5.78052163235843,0.0306183036184279,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age,20–39,%,WTPH2YR,1414,,15.0,5.35491775503623,5.2744337942243,5.43540171584816,0.037760199850657,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age,40–59,%,WTPH2YR,1671,,15.0,5.8216892868589,5.73836265772053,5.90501591599727,0.0390938783007812,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age,60+,%,WTPH2YR,2645,,15.0,6.00081931319207,5.91874424936758,6.08289437701655,0.0385066885563696,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,bmi,BMI <25,%,WTPH2YR,1493,,15.0,5.4777683552107,5.40014674587616,5.55538996454524,0.0364172867691099,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,bmi,BMI 25–<30,%,WTPH2YR,1837,,15.0,5.59264190496987,5.53069300475774,5.654590805182,0.0290642114148018,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,bmi,BMI ≥30,%,WTPH2YR,2319,,15.0,5.97423139787162,5.90007177682722,6.04839101891601,0.0347930455116254,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,sex,Male,%,WTPH2YR,2586,,15.0,5.75379376649216,5.68322156331112,5.82436596967321,0.033109957178233,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,sex,Female,%,WTPH2YR,3144,,15.0,5.67837227327755,5.59815449890424,5.75859004765086,0.0376353146807616,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,education,High school or less,%,WTPH2YR,1913,,15.0,5.91983489936475,5.82058874191181,6.01908105681768,0.0465627524046637,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,education,Some college or associate degree,%,WTPH2YR,1752,,15.0,5.71662376025577,5.66460889873921,5.76863862177232,0.0244035152626131,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,education,College degree or higher,%,WTPH2YR,2063,,15.0,5.49555933059979,5.41274462265632,5.57837403854325,0.0388537031598928,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,income,PIR <1.30,%,WTPH2YR,1069,,15.0,5.84148605527338,5.7018208873401,5.98115122320665,0.0655259085180901,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,income,PIR 1.30–<3.50,%,WTPH2YR,1889,,15.0,5.76430348468106,5.68866298043216,5.83994398892995,0.0354878230200042,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,income,PIR ≥3.50,%,WTPH2YR,2038,,15.0,5.58420655642791,5.50796347243932,5.66044964041651,0.0357705319121555,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,20–39 · BMI <25,%,WTPH2YR,437,,15.0,5.23052063624519,5.08309903398875,5.37794223850162,0.0691649504739848,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,40–59 · BMI <25,%,WTPH2YR,403,,15.0,5.55535456635706,5.42296094715323,5.6877481855609,0.0621143575646152,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,60+ · BMI <25,%,WTPH2YR,653,,15.0,5.75331432445428,5.66166259407213,5.84496605483643,0.0429997184653417,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,20–39 · BMI 25–<30,%,WTPH2YR,438,,15.0,5.21718000255628,5.14183483783573,5.29252516727684,0.035349260261642,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,40–59 · BMI 25–<30,%,WTPH2YR,488,,15.0,5.64417945702232,5.52216038234708,5.76619853169757,0.0572469918086663,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,60+ · BMI 25–<30,%,WTPH2YR,911,,15.0,5.92168792164685,5.85316400778691,5.99021183550679,0.0321489729853992,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,20–39 · BMI ≥30,%,WTPH2YR,521,,15.0,5.59187712193833,5.50959564954067,5.67415859433598,0.0386035280868206,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,40–59 · BMI ≥30,%,WTPH2YR,758,,15.0,6.07081988309238,5.94352864118885,6.1981111249959,0.0597205043716354,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hba1c,age_bmi,60+ · BMI ≥30,%,WTPH2YR,1040,,15.0,6.23862818433927,6.1082949940549,6.36896137462364,0.0611476779058074,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+median_hba1c,overall,All adults,%,WTPH2YR,5730,,15.0,5.5,5.5,5.6,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hba1c,age,20–39,%,WTPH2YR,1414,,15.0,5.2,5.2,5.3,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hba1c,age,40–59,%,WTPH2YR,1671,,15.0,5.5,5.5,5.6,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hba1c,age,60+,%,WTPH2YR,2645,,15.0,5.7,5.7,5.8,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hba1c,bmi,BMI <25,%,WTPH2YR,1493,,15.0,5.4,5.4,5.5,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hba1c,bmi,BMI 25–<30,%,WTPH2YR,1837,,15.0,5.4,5.4,5.5,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hba1c,bmi,BMI ≥30,%,WTPH2YR,2319,,15.0,5.6,5.6,5.7,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+mean_fasting_glucose,overall,All adults,mg/dL,WTSAF2YR,2940,,15.0,108.704476649451,106.231930700521,111.17702259838,1.16003024987385,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,age,20–39,mg/dL,WTSAF2YR,690,,15.0,100.529605213164,97.0565344796565,104.002675946671,1.62944074409009,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,age,40–59,mg/dL,WTSAF2YR,861,,15.0,112.38178871881,108.892509275341,115.871068162278,1.63704529189405,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,age,60+,mg/dL,WTSAF2YR,1389,,15.0,113.820946439466,110.725077681963,116.916815196969,1.45247104908115,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,bmi,BMI <25,mg/dL,WTSAF2YR,780,,15.0,101.915630436068,97.6662118517278,106.165049020408,1.99367542768835,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,bmi,BMI 25–<30,mg/dL,WTSAF2YR,936,,15.0,106.243003671489,103.65234728017,108.833660062807,1.21544345101446,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,bmi,BMI ≥30,mg/dL,WTSAF2YR,1191,,15.0,115.292912096171,112.002123783763,118.583700408578,1.54392034250257,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,sex,Male,mg/dL,WTSAF2YR,1308,,15.0,112.716638186709,109.209996414929,116.22327995849,1.64519107622585,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+mean_fasting_glucose,sex,Female,mg/dL,WTSAF2YR,1632,,15.0,104.781131966838,101.8213708359,107.740893097776,1.38861421191233,publishable,,Design-weighted mean; Taylor t 95% CI,fasting
+obesity,overall,All adults,proportion,WTMEC2YR,5929,708.062034676408,15.0,0.402638770802262,0.363092039651555,0.443150335951964,0.0184306502333135,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,age,20–39,proportion,WTMEC2YR,1498,262.558382094397,15.0,0.355284187816413,0.29244279832934,0.422041881309257,0.0295365085374714,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,age,40–59,proportion,WTMEC2YR,1709,807.884099717774,15.0,0.463779702401978,0.425904842815741,0.501968255111741,0.017544983458853,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,age,60+,proportion,WTMEC2YR,2722,990.79635245451,15.0,0.388962881298848,0.35580936847172,0.422899762486164,0.0154880119957887,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,sex,Male,proportion,WTMEC2YR,2680,640.265541999071,15.0,0.392029021620645,0.350687141424306,0.434555059794072,0.0192939198000434,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,sex,Female,proportion,WTMEC2YR,3249,502.248547169603,15.0,0.412848722400721,0.365613545764696,0.461305766902774,0.021969042702011,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,education,High school or less,proportion,WTMEC2YR,2005,559.661825233608,15.0,0.445870165737003,0.400517668411426,0.491902319688423,0.0210110197563536,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,education,Some college or associate degree,proportion,WTMEC2YR,1813,873.454691817279,15.0,0.450491204177867,0.414215487661374,0.487163254718985,0.0168348903135681,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,education,College degree or higher,proportion,WTMEC2YR,2108,339.466202003168,15.0,0.315546862650589,0.262225640835067,0.372720637075414,0.0252235100415447,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,income,PIR <1.30,proportion,WTMEC2YR,1127,790.104672668458,15.0,0.436641735950557,0.398677611843736,0.475166724168343,0.0176446335052085,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,income,PIR 1.30–<3.50,proportion,WTMEC2YR,1954,512.145906376165,15.0,0.431111126412252,0.383953223492808,0.479215322290296,0.0218832329172887,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,income,PIR ≥3.50,proportion,WTMEC2YR,2077,470.827576121324,15.0,0.365242839088789,0.317873540427106,0.414629737797629,0.0221903275984987,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,race,Mexican American,proportion,WTMEC2YR,395,102.025830129198,14.0,0.475717113641315,0.366699670795541,0.58646030282609,0.0494426978295089,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,race,Other Hispanic,proportion,WTMEC2YR,596,254.485762357385,15.0,0.409069084793448,0.342852361424731,0.477816578583326,0.030820163630909,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,race,Non-Hispanic White,proportion,WTMEC2YR,3509,785.31184052401,15.0,0.395641794737929,0.35824480435374,0.433969995621567,0.0174492682940592,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,race,Non-Hispanic Black,proportion,WTMEC2YR,716,412.626675818742,14.0,0.516943069009082,0.46287327469182,0.570720255948631,0.0246003828936794,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,race,Non-Hispanic Asian,proportion,WTMEC2YR,330,105.544452821806,14.0,0.133740687683911,0.0707776692409122,0.222524431541549,0.0331312657325945,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+obesity,race,Other race including multiracial,proportion,WTMEC2YR,383,121.40193981728,15.0,0.446872474435373,0.348965524252665,0.547904828827883,0.0451223411561669,publishable,,Taylor linearization; Korn–Graubard 95% CI,biomedical
+mean_systolic,overall,All adults,mm Hg,WTMEC2YR,5824,,15.0,121.27012749937,120.486420254086,122.053834744654,0.367687448626934,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,age,20–39,mm Hg,WTMEC2YR,1452,,15.0,113.576074056881,112.594857370877,114.557290742885,0.460351823972578,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,age,40–59,mm Hg,WTMEC2YR,1681,,15.0,121.543551219031,120.757198777418,122.329903660644,0.368928480268721,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,age,60+,mm Hg,WTMEC2YR,2691,,15.0,129.346735608707,128.040859286793,130.652611930622,0.612670529609841,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,bmi,BMI <25,mm Hg,WTMEC2YR,1547,,15.0,119.126208936808,117.814280098619,120.438137774998,0.615510154074601,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,bmi,BMI 25–<30,mm Hg,WTMEC2YR,1858,,15.0,121.23720728865,119.988697138694,122.485717438606,0.58575637061474,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,bmi,BMI ≥30,mm Hg,WTMEC2YR,2361,,15.0,122.682330612056,121.679919235672,123.684741988439,0.470295615709666,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,sex,Male,mm Hg,WTMEC2YR,2646,,15.0,123.773723947876,123.005018944397,124.542428951356,0.360648932591786,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_systolic,sex,Female,mm Hg,WTMEC2YR,3178,,15.0,118.838043035304,117.776190757387,119.899895313221,0.49818316372029,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,overall,All adults,mm Hg,WTMEC2YR,5824,,15.0,74.7650064052875,74.104316463739,75.425696346836,0.309972123395955,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,age,20–39,mm Hg,WTMEC2YR,1452,,15.0,72.8601613272413,71.9075311164632,73.8127915380195,0.446940070790169,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,age,40–59,mm Hg,WTMEC2YR,1681,,15.0,77.8200140825834,77.3219259006629,78.3181022645038,0.233685185257184,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,age,60+,mm Hg,WTMEC2YR,2691,,15.0,73.5521121697296,72.7866266343323,74.3175977051269,0.359138473154092,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,bmi,BMI <25,mm Hg,WTMEC2YR,1547,,15.0,71.3948439484835,70.5163471610263,72.2733407359407,0.412159316314689,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,bmi,BMI 25–<30,mm Hg,WTMEC2YR,1858,,15.0,73.6706418669192,72.9720821924077,74.3692015414307,0.327739249548153,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,bmi,BMI ≥30,mm Hg,WTMEC2YR,2361,,15.0,78.0042292483718,77.1420616147969,78.8663968819466,0.404498260524584,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,sex,Male,mm Hg,WTMEC2YR,2646,,15.0,75.8343536081469,75.1580594580499,76.5106477582438,0.317293060727537,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_diastolic,sex,Female,mm Hg,WTMEC2YR,3178,,15.0,73.7262037179304,72.8391154916309,74.61329194423,0.41619011256802,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,overall,All adults,mg/dL,WTPH2YR,5462,,15.0,188.009319052148,185.597631048824,190.421007055472,1.13147787539609,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,age,20–39,mg/dL,WTPH2YR,1347,,15.0,179.652452878064,176.540030565551,182.764875190578,1.46023738586594,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,age,40–59,mg/dL,WTPH2YR,1598,,15.0,198.82847815753,194.949940451299,202.707015863762,1.81967136604799,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,age,60+,mg/dL,WTPH2YR,2517,,15.0,185.482376254964,183.148342592405,187.816409917523,1.09504523220884,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,sex,Male,mg/dL,WTPH2YR,2481,,15.0,185.167278768254,182.119263667596,188.215293868912,1.4300198224291,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,sex,Female,mg/dL,WTPH2YR,2981,,15.0,190.742341113056,188.262732188854,193.221950037258,1.16334394561099,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,bmi,BMI <25,mg/dL,WTPH2YR,1426,,15.0,185.698881929841,182.197940597101,189.199823262581,1.64251663382472,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,bmi,BMI 25–<30,mg/dL,WTPH2YR,1749,,15.0,189.665442051776,186.55159883173,192.779285271822,1.46090402493112,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,bmi,BMI ≥30,mg/dL,WTPH2YR,2215,,15.0,188.549969690962,185.423888356466,191.676051025457,1.46664571113484,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,education,High school or less,mg/dL,WTPH2YR,1800,,15.0,185.518140269441,182.962225739144,188.074054799738,1.19914381066234,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,education,Some college or associate degree,mg/dL,WTPH2YR,1667,,15.0,186.470380030115,183.55390724228,189.38685281795,1.36830486741304,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,education,College degree or higher,mg/dL,WTPH2YR,1993,,15.0,191.965309080218,188.926966304302,195.003651856133,1.42548191311637,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,income,PIR <1.30,mg/dL,WTPH2YR,986,,15.0,185.345734835445,181.203313504126,189.488156166763,1.94347613808071,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,income,PIR 1.30–<3.50,mg/dL,WTPH2YR,1806,,15.0,185.905688618497,182.881898320052,188.929478916943,1.4186544104431,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,income,PIR ≥3.50,mg/dL,WTPH2YR,1968,,15.0,192.123683257766,189.696170121675,194.551196393857,1.13890246248053,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,race,Mexican American,mg/dL,WTPH2YR,365,,14.0,187.166428149217,180.855910322789,193.476945975645,2.94225894909601,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,race,Other Hispanic,mg/dL,WTPH2YR,557,,15.0,187.280965182858,182.348429001599,192.213501364118,2.31416980595894,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,race,Non-Hispanic White,mg/dL,WTPH2YR,3277,,15.0,189.204969870978,186.395115384918,192.014824357038,1.31828336819589,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,race,Non-Hispanic Black,mg/dL,WTPH2YR,626,,13.0,179.622414840307,175.584825196818,183.660004483796,1.86893548534444,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,race,Non-Hispanic Asian,mg/dL,WTPH2YR,300,,14.0,193.609415651713,185.157517207359,202.061314096067,3.94067087975027,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_total_cholesterol,race,Other race including multiracial,mg/dL,WTPH2YR,337,,15.0,187.237415969591,183.108657637514,191.366174301668,1.93706594682393,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,overall,All adults,mg/dL,WTPH2YR,5462,,15.0,53.6094869409545,52.6570642464628,54.5619096354461,0.446842711560195,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,age,20–39,mg/dL,WTPH2YR,1347,,15.0,51.7364989018582,50.3406707485209,53.1323270551956,0.654872716196888,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,age,40–59,mg/dL,WTPH2YR,1598,,15.0,53.2237149273899,52.1173800625701,54.3300497922098,0.519052804756527,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,age,60+,mg/dL,WTPH2YR,2517,,15.0,56.1233980796181,55.4669908454201,56.7798053138161,0.307962830068134,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,sex,Male,mg/dL,WTPH2YR,2481,,15.0,48.8380556694842,47.9202884712313,49.7558228677371,0.430583590479451,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,sex,Female,mg/dL,WTPH2YR,2981,,15.0,58.1978902091751,57.0673013466782,59.328479071672,0.53043191421167,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,bmi,BMI <25,mg/dL,WTPH2YR,1426,,15.0,60.351664762704,58.9439124476276,61.7594170777803,0.660467107001897,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,bmi,BMI 25–<30,mg/dL,WTPH2YR,1749,,15.0,53.1674219119794,52.1386346511491,54.1962091728096,0.482670238652097,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,bmi,BMI ≥30,mg/dL,WTPH2YR,2215,,15.0,49.3149929637864,48.3538924778058,50.276093449767,0.450914021391105,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,education,High school or less,mg/dL,WTPH2YR,1800,,15.0,51.5846316576652,50.6143446393558,52.5549186759746,0.455224014253925,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,education,Some college or associate degree,mg/dL,WTPH2YR,1667,,15.0,52.7592454824446,51.7850976964043,53.7333932684849,0.457035348582198,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,education,College degree or higher,mg/dL,WTPH2YR,1993,,15.0,56.4602225712258,55.2234457021675,57.6969994402841,0.580251534283197,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,income,PIR <1.30,mg/dL,WTPH2YR,986,,15.0,51.7967000580597,50.7106133420478,52.8827867740716,0.509553096518019,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,income,PIR 1.30–<3.50,mg/dL,WTPH2YR,1806,,15.0,52.8849309198558,51.7482915565643,54.0215702831473,0.533270593085038,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,income,PIR ≥3.50,mg/dL,WTPH2YR,1968,,15.0,55.2836537150445,54.1285153982895,56.4387920317996,0.541949641342178,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,race,Mexican American,mg/dL,WTPH2YR,365,,14.0,49.8161305736698,48.7520160734493,50.8802450738904,0.496140015328797,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,race,Other Hispanic,mg/dL,WTPH2YR,557,,15.0,51.532338845137,49.2713838178729,53.7932938724012,1.06075934660246,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,race,Non-Hispanic White,mg/dL,WTPH2YR,3277,,15.0,54.2184991660593,53.284965745214,55.1520325869045,0.437980539013923,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,race,Non-Hispanic Black,mg/dL,WTPH2YR,626,,13.0,55.1257137150233,52.8205355285034,57.4308919015431,1.06703000880143,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,race,Non-Hispanic Asian,mg/dL,WTPH2YR,300,,14.0,54.4137193680663,52.2260981106363,56.6013406254962,1.01997148236395,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+mean_hdl,race,Other race including multiracial,mg/dL,WTPH2YR,337,,15.0,51.6484905445093,49.1320855813298,54.1648955076888,1.18060733289307,publishable,,Design-weighted mean; Taylor t 95% CI,biomedical
+median_hdl,overall,All adults,mg/dL,WTPH2YR,5462,,15.0,51.0,50.0,53.0,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hdl,age,20–39,mg/dL,WTPH2YR,1347,,15.0,50.0,48.0,53.0,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hdl,age,40–59,mg/dL,WTPH2YR,1598,,15.0,51.0,50.0,53.0,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hdl,age,60+,mg/dL,WTPH2YR,2517,,15.0,54.0,54.0,55.0,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hdl,sex,Male,mg/dL,WTPH2YR,2481,,15.0,47.0,46.0,48.0,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+median_hdl,sex,Female,mg/dL,WTPH2YR,2981,,15.0,57.0,56.0,59.0,,publishable,,Design-weighted median; Woodruff 95% CI,biomedical
+cardiometabolic_none,overall,All adults,proportion,WTPH2YR,5231,1160.27668000474,15.0,0.364123425124998,0.333957371444295,0.3951074275312,0.0141263493059896,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,age,20–39,proportion,WTPH2YR,1281,455.63451394734,15.0,0.537559618669447,0.486399995043914,0.588138989850049,0.0233578511676035,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,age,40–59,proportion,WTPH2YR,1540,819.519434058289,15.0,0.296068202918103,0.262312204843221,0.331568724944723,0.0159470937319637,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,age,60+,proportion,WTPH2YR,2410,1140.53171437517,15.0,0.247244130524059,0.220317091765091,0.275722313877796,0.0127742787115962,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,sex,Male,proportion,WTPH2YR,2387,2162.09638210497,15.0,0.348901240458999,0.327047889577105,0.371240030267974,0.0102503139118471,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,sex,Female,proportion,WTPH2YR,2844,481.323175309759,15.0,0.379037993193055,0.331726352490998,0.428120832623966,0.0221133988885217,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,income,PIR <1.30,proportion,WTPH2YR,918,487.364065992797,15.0,0.329923532818142,0.284737708788375,0.377566516383341,0.0212981596197285,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,income,PIR 1.30–<3.50,proportion,WTPH2YR,1737,715.403263880504,15.0,0.333353921818251,0.29587931960355,0.372462947984395,0.0176248321667756,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_none,income,PIR ≥3.50,proportion,WTPH2YR,1913,566.031006207971,15.0,0.388695845830038,0.344814028868875,0.433960010350041,0.0204886579552222,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,overall,All adults,proportion,WTPH2YR,5231,2827.97450764979,15.0,0.349499662453945,0.330378034198645,0.368990480759898,0.0089662201563641,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,age,20–39,proportion,WTPH2YR,1281,581.948851574804,15.0,0.270123316569205,0.231393747835414,0.311635059284165,0.0184061676703943,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,age,40–59,proportion,WTPH2YR,1540,1168.58495139153,15.0,0.359022080291384,0.329086802754305,0.389799037457877,0.0140330466680388,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,age,60+,proportion,WTPH2YR,2410,1997.87575143766,15.0,0.426984123952799,0.403257004605093,0.450965101132152,0.0110663640528191,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,sex,Male,proportion,WTPH2YR,2387,1425.18920720369,15.0,0.334565904482525,0.307955563119383,0.361985387714602,0.0124984772017672,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,sex,Female,proportion,WTPH2YR,2844,1377.98998543043,15.0,0.364131632480831,0.336457818599103,0.392492790632882,0.0129625302764032,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,income,PIR <1.30,proportion,WTPH2YR,918,911.46622948978,15.0,0.355979540239581,0.322177840369918,0.390885175997498,0.0158595938061137,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,income,PIR 1.30–<3.50,proportion,WTPH2YR,1737,1737.0,15.0,0.341079193285063,0.318243612901305,0.364479435523063,0.0107195269892214,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_one,income,PIR ≥3.50,proportion,WTPH2YR,1913,1021.73588902826,15.0,0.364584972294479,0.332440442490626,0.397655568825078,0.0150577054846025,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,overall,All adults,proportion,WTPH2YR,5231,1942.5912289905,15.0,0.286376912421058,0.264613321062893,0.308906103796101,0.0102568200357123,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,age,20–39,proportion,WTPH2YR,1281,775.224633679059,15.0,0.192317064761348,0.162851616145049,0.224577845473595,0.0141551860630466,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,age,40–59,proportion,WTPH2YR,1540,1540.0,15.0,0.344909716790514,0.319410202730933,0.37109351886896,0.0119683850612884,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,age,60+,proportion,WTPH2YR,2410,744.910194377546,15.0,0.325771745523143,0.289286145584896,0.363898602204645,0.0171714995441624,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,sex,Male,proportion,WTPH2YR,2387,1059.77820845731,15.0,0.316532855058474,0.286182148668107,0.34809402846024,0.0142876474738885,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,sex,Female,proportion,WTPH2YR,2844,904.705922279584,15.0,0.256830374326113,0.226217518417991,0.289329013238428,0.0145249100419226,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,income,PIR <1.30,proportion,WTPH2YR,918,737.680174863317,15.0,0.314096926942277,0.277871174352693,0.352088817807123,0.0170894923499278,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,income,PIR 1.30–<3.50,proportion,WTPH2YR,1737,1231.86298443945,15.0,0.325566884896685,0.297176656608196,0.354945225282662,0.0133508326585421,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+cardiometabolic_cooccurrence,income,PIR ≥3.50,proportion,WTPH2YR,1913,657.402935680255,15.0,0.246719181875481,0.211430754589021,0.284721135821713,0.0168137309179683,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_bp,overall,All adults,proportion,WTPH2YR,5231,1743.87733009123,15.0,0.195264573348374,0.17531999535638,0.216430024770006,0.0094924938119507,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_bp,age,20–39,proportion,WTPH2YR,1281,627.619164018554,15.0,0.156205314822739,0.126387982607565,0.189903528663887,0.0144916620629215,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_bp,age,40–59,proportion,WTPH2YR,1540,1540.0,15.0,0.233506200270904,0.212576106548982,0.255457294715083,0.0092838846830096,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_bp,age,60+,proportion,WTPH2YR,2410,628.987651485367,15.0,0.196162267768158,0.163257110035339,0.232481788959319,0.0158332792423458,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_bp,sex,Male,proportion,WTPH2YR,2387,1266.56311253375,15.0,0.213272765337333,0.189100362887929,0.239029895397021,0.0115097628307641,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_bp,sex,Female,proportion,WTPH2YR,2844,823.183435404209,15.0,0.1776202988178,0.149936060453769,0.208066081155646,0.0133209187041743,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_hba1c,overall,All adults,proportion,WTPH2YR,5231,2091.37677406506,15.0,0.0704836400154662,0.0589942078136262,0.0834207755476805,0.0055970159031945,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_hba1c,age,20–39,proportion,WTPH2YR,1281,1281.0,15.0,0.0218993960795621,0.014606342959298,0.0314854312417201,0.003555100355846,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_hba1c,age,40–59,proportion,WTPH2YR,1540,1032.06060773451,15.0,0.0885885713382162,0.0705914899866772,0.109413411869528,0.0088449113208539,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_hba1c,age,60+,proportion,WTPH2YR,2410,1069.31602570905,15.0,0.104288992894888,0.0851385743415541,0.126057677816795,0.0093465246255043,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_hba1c,sex,Male,proportion,WTPH2YR,2387,765.001792128569,15.0,0.0728203921590802,0.0540215256542912,0.0956199073061155,0.0093945766913277,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+obesity_and_elevated_hba1c,sex,Female,proportion,WTPH2YR,2844,740.83907399841,15.0,0.0681941099861819,0.0497397631280878,0.0908338547989886,0.0092613483209189,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+elevated_bp_and_nonhdl,overall,All adults,proportion,WTPH2YR,5231,3327.05021456402,15.0,0.0476908773088022,0.0401140517846077,0.0562249521850826,0.0036946810267443,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+elevated_bp_and_nonhdl,age,20–39,proportion,WTPH2YR,1281,1156.81670053547,15.0,0.0251233025602525,0.0162629696733264,0.0369711998510029,0.004601304073243,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+elevated_bp_and_nonhdl,age,40–59,proportion,WTPH2YR,1540,961.537257695035,15.0,0.0740986749086001,0.0570636015485537,0.0942898636093945,0.0084470393079409,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+elevated_bp_and_nonhdl,age,60+,proportion,WTPH2YR,2410,2410.0,15.0,0.0434246311171184,0.0356397238938868,0.0523420514740791,0.0033636738208213,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+elevated_bp_and_nonhdl,sex,Male,proportion,WTPH2YR,2387,1086.40483171231,15.0,0.0588802976150324,0.0445564422350002,0.0761051683757414,0.007141864180271,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+elevated_bp_and_nonhdl,sex,Female,proportion,WTPH2YR,2844,2218.59604117402,15.0,0.0367275777259145,0.0286841555650441,0.0462563289330646,0.0039932967975986,publishable,,Taylor linearization; Korn–Graubard 95% CI,burden
+laboratory_coverage_hba1c,overall,All adults,proportion,none,6064,,,0.951022427440633,,,,publishable,,Observed sample proportion; no CI,mec_audit
+laboratory_coverage_hba1c,age,20–39,proportion,none,1559,,,0.930724823604875,,,,publishable,,Observed sample proportion; no CI,mec_audit
+laboratory_coverage_hba1c,age,40–59,proportion,none,1733,,,0.964223889209463,,,,publishable,,Observed sample proportion; no CI,mec_audit
+laboratory_coverage_hba1c,age,60+,proportion,none,2772,,,0.954184704184704,,,,publishable,,Observed sample proportion; no CI,mec_audit
+laboratory_coverage_hba1c,sex,Male,proportion,none,2720,,,0.950735294117647,,,,publishable,,Observed sample proportion; no CI,mec_audit
+laboratory_coverage_hba1c,sex,Female,proportion,none,3344,,,0.951255980861244,,,,publishable,,Observed sample proportion; no CI,mec_audit
+missing_data_rate_income,overall,All adults,proportion,none,7809,,,0.169035728006147,,,,publishable,,Observed sample proportion; no CI,interview
+missing_data_rate_income,age,20–39,proportion,none,2084,,,0.168426103646833,,,,publishable,,Observed sample proportion; no CI,interview
+missing_data_rate_income,age,40–59,proportion,none,2221,,,0.165240882485367,,,,publishable,,Observed sample proportion; no CI,interview
+missing_data_rate_income,age,60+,proportion,none,3504,,,0.171803652968037,,,,publishable,,Observed sample proportion; no CI,interview
+missing_data_rate_income,sex,Male,proportion,none,3488,,,0.172591743119266,,,,publishable,,Observed sample proportion; no CI,interview
+missing_data_rate_income,sex,Female,proportion,none,4321,,,0.166165239527887,,,,publishable,,Observed sample proportion; no CI,interview
+analytical_sample_size,overall,All adults,participants,none,2938,,,2938.0,,,,publishable,,Observed sample count; no CI,diabetes
+analytical_sample_size,age,20–39,participants,none,688,,,688.0,,,,publishable,,Observed sample count; no CI,diabetes
+analytical_sample_size,age,40–59,participants,none,861,,,861.0,,,,publishable,,Observed sample count; no CI,diabetes
+analytical_sample_size,age,60+,participants,none,1389,,,1389.0,,,,publishable,,Observed sample count; no CI,diabetes
+analytical_sample_size,sex,Male,participants,none,1306,,,1306.0,,,,publishable,,Observed sample count; no CI,diabetes
+analytical_sample_size,sex,Female,participants,none,1632,,,1632.0,,,,publishable,,Observed sample count; no CI,diabetes
